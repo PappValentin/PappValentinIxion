@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\bin\Debug\PappValentin.exe.config
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\bin\Debug\PappValentin.exe
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\bin\Debug\PappValentin.pdb
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\obj\Debug\feladat1.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\obj\Debug\feladat1.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\obj\Debug\feladat1.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\obj\Debug\PappValentin.exe
+C:\Users\tanulo\source\repos\PappValentinIxion\PappValentin\obj\Debug\PappValentin.pdb
